@@ -3,7 +3,10 @@ env/
 .env
 .env.*
 !.env.example
-data/
+data/*
+!data/evaluation/
+data/evaluation/*
+!data/evaluation/retrieval_questions.json
 __pycache__/
 *.pyc
 RAG_Agent_30_Day_Plan.docx
