@@ -1,0 +1,11 @@
+.git/
+.gitignore
+.venv/
+env/
+__pycache__/
+*.pyc
+.env
+.streamlit/
+data/raw/
+data/processed/
+RAG_Agent_30_Day_Plan.docx
