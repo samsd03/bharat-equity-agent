@@ -28,7 +28,7 @@ The current sample covers FY 2025-26 reports for HDFC Bank, ICICI Bank, Infosys,
 
 ## Current status and limitations
 
-This is an experimental portfolio project, not a production-grade financial research service. The current retrieval benchmark has 30 questions: company-filtered Hit@5 is **60%**. A recent five-question answer sample scored **80% correctness**, and the model has inconsistently abstained on an ICICI ratio question even when relevant evidence was retrieved. These preliminary results are small and should not be treated as a reliability guarantee.
+This is an experimental portfolio project, not a production-grade financial research service. On the same 30-question retrieval benchmark and index, hybrid lexical/semantic ranking improved unfiltered Hit@5 from **20% to 43.33%** and company-filtered Hit@5 from **30% to 60%**. Unfiltered MRR@5 rose from **10.28% to 29.17%**; company-filtered MRR@5 rose from **13.28% to 40.61%**. Hit@5 measures whether the expected report page appears in the top five results; these are retrieval metrics, not answer-accuracy scores. A recent five-question answer sample scored **80% correctness**, and the model has inconsistently abstained on an ICICI ratio question even when relevant evidence was retrieved. These preliminary results are small and should not be treated as a reliability guarantee.
 
 Answers can be incomplete or incorrect. Check every answer against its cited report page. The app displays an investment-not-advice disclaimer.
 
